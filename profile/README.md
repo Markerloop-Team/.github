@@ -1,14 +1,12 @@
 # Markerloop
 
-Engineering team from Almaty, Kazakhstan. We build marketplaces, e-commerce, fintech and ticketing products end to end: architecture, backend, web, mobile, payments and integrations.
+**AI-native product studio. We take AI-built prototypes to production.**
 
-The repositories here are **showcase slices** of systems we have shipped to production. Each one isolates a single hard part of a real product, with tests, CI and a short write-up of the design decisions.
+You can build a prototype with AI in a weekend. Payments, roles, load, security and app store releases are a different job, and that is the one we do. We are an engineering team from Almaty, Kazakhstan, and we build with AI agents ourselves:
 
-| Repository | What it shows | Stack |
-|---|---|---|
-| [marketplace-split-payments](https://github.com/Markerloop-Team/marketplace-split-payments) | One checkout split across many sellers: commission, double-entry ledger, payouts, partial refunds | Go, PostgreSQL, Kafka |
-| [pim-bulk-import](https://github.com/Markerloop-Team/pim-bulk-import) | Bulk catalogue import from Excel with per-category attribute validation | Python, FastAPI, PostgreSQL |
-| [ticketing-seat-hold](https://github.com/Markerloop-Team/ticketing-seat-hold) | Season poster, two halls, 15-minute seat hold, QR tickets and entry validation | Django, Celery, Vue 3 |
+- **Our own platform** where an AI agent builds and publishes sites through 36 MCP tools. The source is below.
+- **A two-sided marketplace** launched in three months and used by nearly 200,000 people every month.
+- **Live demos** of shipped products at [showroom.markerloop.com](https://showroom.markerloop.com), and two open-source Mac apps.
 
 ## Markerloop platform
 
@@ -28,6 +26,16 @@ Our own product: a shared backend and site builder where an AI agent builds and 
 | [markerloop-bot](https://github.com/Markerloop-Team/markerloop-bot) | Telegram bot: login, OAuth tokens, idempotent notifications |
 | [go-sdk](https://github.com/Markerloop-Team/go-sdk) | Shared Go SDK: JWT, middleware, response envelope |
 | [markerloop-landing](https://github.com/Markerloop-Team/markerloop-landing) | markerloop.com (Astro) |
+
+## Slices of client systems
+
+**Showcase slices** of systems we have shipped to production. Each one isolates a single hard part of a real product, with tests, CI and a short write-up of the design decisions.
+
+| Repository | What it shows | Stack |
+|---|---|---|
+| [marketplace-split-payments](https://github.com/Markerloop-Team/marketplace-split-payments) | One checkout split across many sellers: commission, double-entry ledger, payouts, partial refunds | Go, PostgreSQL, Kafka |
+| [pim-bulk-import](https://github.com/Markerloop-Team/pim-bulk-import) | Bulk catalogue import from Excel with per-category attribute validation | Python, FastAPI, PostgreSQL |
+| [ticketing-seat-hold](https://github.com/Markerloop-Team/ticketing-seat-hold) | Season poster, two halls, 15-minute seat hold, QR tickets and entry validation | Django, Celery, Vue 3 |
 
 ## Open source
 
