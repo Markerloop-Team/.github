@@ -2,7 +2,7 @@
 
 **AI-native product studio. We take AI-built prototypes to production.**
 
-You can build a prototype with AI in a weekend. Payments, roles, load, security and app store releases are a different job, and that is the one we do. We are an engineering team from Almaty, Kazakhstan, and we build with AI agents ourselves:
+You can build a prototype with AI in a weekend. Payments, roles, load, security and app store releases are a different job, and that is the one we do. We are an engineering team from Almaty, Kazakhstan. The core team has been shipping products together since 2019; Markerloop as a company started in 2026. We build with AI agents ourselves:
 
 - **Our own platform** where an AI agent builds and publishes sites through 36 MCP tools. The source is below.
 - **A two-sided marketplace** launched in three months and used by nearly 200,000 people every month.
